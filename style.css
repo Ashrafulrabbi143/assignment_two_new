@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.inter-font-style {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.navbar,header, .home{
+  display: flex;
+}
+.space{
+  justify-content: space-between;
+  padding: 10px;
+}
+.home li{
+  list-style: none;
+  padding-right: 30px;
+}
+.home li a{
+   text-decoration: none;
+   font-weight: 500;
+   font-size: 16px;
+   color: #FFFFFF;
+    
+}
+.navbar{
+  margin: 0 auto;
+}
+
+.btn_primary{
+  background: linear-gradient(#F7E93F,
+          #FB09B4,
+          #9100F8);
+          font-weight: 600;
+          font-size: 16px;
+          padding: 5px 8px;
+          border-radius: 20px;
+          cursor: pointer;
+          color: #FFFFFF;
+}
+header{
+  /* max-width: 1600px;
+  max-height: 92px; */
+  background-color:#1A0B2E;
+}
+.first_color{
+  color: white;
+}
+.second_color{
+  color:#db0e0e;
+}
+.bg_img{
+  width: 100%;
+}
+.circle_position{
+  width: 270px;
+  position: relative;
+  bottom:500px;
+  left: 500px;
+}
+.microphone_position{
+    position: relative;
+  bottom:550px;
+  left: 300px;
+}
+.new_btn{
+  background-color: rgb(50, 212, 61);
+      color: white;
+      /* width: 5%; */
+      font-weight: 600;
+      font-size: 12px;
+      padding: 6px;
+      border-radius: 10px;
+      position: absolute;
+      left: 700px;
+      bottom: 400px;
+}
+ .color{
+  color: rgb(246, 242, 242);
+ }
+ .hero_section{
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+ }
+ .hero_section{
+  position: absolute;
+  bottom: 40px;
+  left: 360px;
+ }
+ .h1_style{
+  font-weight:700;
+  font-size:40px ;
+  color:#FFFFFF;
+  padding-bottom: 8px;
+ }
+ .p_style{
+  font-size:16px ;
+  line-height: auto;
+  color:#FFFFFF;
+  padding-bottom: 24px;
+ }
+ .btn_two{
+   background: linear-gradient(#F7E93F,
+          #FB09B4,
+          #9100F8);
+          font-weight: 600;
+          font-size: 16px;
+          padding: 5px 8px;
+          border-radius: 20px;
+          cursor: pointer;
+          color: #FFFFFF;
+ }
+ .btn_three{
+   
+          font-weight: 600;
+          font-size: 16px;
+          border: 2px solid #00FF88;
+          padding: 5px 8px;
+          border-radius: 20px;
+          cursor: pointer;
+          color: #00FF88;
+          background-color: #1A0B2E;
+          
+ }
