@@ -4,13 +4,16 @@
   padding: 0;
   box-sizing: border-box;
 }
+body{
+  overflow-x: hidden;
+}
 .inter-font-style {
   font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
 }
-.navbar,header, .home{
+.navbar, header, .home{
   display: flex;
 }
 .space{
@@ -44,8 +47,8 @@
           color: #FFFFFF;
 }
 header{
-  /* max-width: 1600px;
-  max-height: 92px; */
+  max-width: 1600px;
+  
   background-color:#1A0B2E;
 }
 .first_color{
@@ -128,4 +131,276 @@ header{
           color: #00FF88;
           background-color: #1A0B2E;
           
+ }
+ .podcast{
+  margin: 0;
+  padding: 0;
+  background-color: #1A0B2E;
+  border: 2px solid red;
+ }
+.podcast .podcast_pera, .num_sector{
+  justify-content:center;
+  text-align: center;
+}
+.podcast .podcast_pera h2{
+  font-weight: 700;
+  font-size: 48px;
+  line-height: auto;
+  color: #FFFFFF;
+  padding-bottom: 10px;
+}
+.podcast .podcast_pera p{
+  font-size: 16px;
+  line-height: 20px;
+  color: #FFFFFF;
+}
+.podcast .podcast_pera .late_pera{
+  font-size: 16px;
+  line-height: 20px;
+  color: #FFFFFF;
+  margin-top: 40px;
+}
+.num_sector{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+}
+.num_sector .num_box h2{
+  font-size: 40px;
+  color: #00FF88;
+  margin-top: 20px;
+}
+.num_sector .num_box p{
+   font-size: 16px;
+  line-height: 20px;
+  color: #FFFFFF;
+  margin-top: 16px;
+}
+
+ .color{
+  color:#ffffff;
+ }
+ .container {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3, 100px);
+
+    }
+
+    .box {
+      background-color: #351165;
+      padding-bottom: 50px;
+      border-radius: 10px;
+      
+    }
+    .box:hover{
+      background-color: #9100F8;
+    }
+    .box{
+      box-shadow: rgb(80, 42, 130,0.8);
+    }
+
+    #sidebar {
+      grid-row: span 2;
+    }
+
+    #two,
+    #three,
+    #four {
+      grid-column: span 2;
+    }
+    .back_color{
+      background-color: #230E3D;
+      padding-bottom: 70px;
+    }
+    
+    .container .box h4{
+      font-weight: 700;
+      font-size: 24px;
+      color: #FFFFFF;
+    }
+    .container .box p{
+      font-size: 16px;
+      color: #FFFFFF;
+    }
+    #sidebar{
+        padding-top: 40px;
+    }
+    .h1_color{
+      color: #ffffff;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding-top: 30px;
+      padding-bottom: 30px;
+    }
+    #two img{
+      width: 1.25rem;
+    }
+    #three img{
+      width: 1.25rem;
+    }
+    #four img{
+      width: 1.25rem;
+    }
+    #five img{
+      width: 1.25rem;
+    }
+     
+    .card{
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+    }
+    .display_flex{
+      display: flex;
+      gap: 3px;
+      justify-content: center;
+      text-align: center;
+      align-items: center;
+    }
+    #card_section .card_header h2{
+      color: #ffffff;
+    }
+    #card_section .card_header{
+      justify-content: center;
+      text-align: center;
+      align-items: center;
+      padding-top: 30px;
+      padding-bottom: 30px;
+    }
+    #card_section{
+      background-color: #351165;
+      display: block;
+      /* max-width: 1220px; */
+    }
+    #card_section .card_box{
+    position: relative;
+    left: 20px;
+    }
+    #card_section .card{
+      text-align: center;
+      background-color: #250D44;
+      gap: 20px;
+    }
+    #card_section .card .card_box h2{
+      font-weight: 700;
+      font-size: 16px;
+      color: #ffffff;
+    }
+    #card_section .card .card_box p{
+      font-size: 10px;
+      line-height: 24px;
+      color: #ffffff;
+    }
+    #main_color{
+      max-width: 1620px;
+      max-height: 320px;
+      background-color:#230E3D;
+      padding-bottom: 50px;
+    }
+    #mid_section{
+      max-width: 1220px;
+      max-height: 280px;
+      margin: 0 auto;
+      border-radius: 40px;
+    }
+    #mid_section .mid_color{
+      background-color: #533C72;
+    }
+    #mid_section .mid_header h2{
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-size: 38px;
+      font-weight: 600;
+      color: #ffffff;
+        padding-top: 30px;
+      padding-bottom: 30px;
+    }
+    #mid_section h3{
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 30px;
+      padding-bottom: 20px;
+    }
+    #mid_section p{
+      font-size: 16px;
+      line-height: 24px;
+      color: #ffffff;
+    }
+    #mid_section .display{
+      display: flex;
+      gap: 30px;
+    }
+    
+    #img_gap{
+    margin-right: 50px;
+    }
+
+
+
+
+
+
+
+
+
+ @media screen and (max-width:576px){
+  .navbar,header, .home{
+    flex-direction: column;
+  }
+  .btn_primary{
+    height: 30%;
+    width: 30%;       
+  }
+  .space{
+    max-width: 100%;
+  }
+  .navbar, .btn_position{
+     justify-content: center;
+    align-items: center;
+     text-align: center;
+     gap: 10px;
+  }
+  .circle_position{
+  width: 30%;
+  position: relative;
+  bottom:180px;
+  left: 130px;
+}
+.microphone_position{
+    position: relative;
+  bottom:200px;
+  left: 50px;
+  width: 40px;
+}
+.new_btn {
+
+    position: absolute;
+    left: 220px;
+    bottom: 480px;
+}
+.hero_section {
+    
+    position: absolute;
+    bottom: 300px;
+    left: 30px;
+}
+.h1_style{
+  font-size: .9rem;
+  position: absolute;
+  left: 120px;
+  bottom: 75px;
+}
+.p_style{
+  font-size: 0.6rem;
+   position: relative;
+   bottom: 20px;
+   
+}
+.btn_two,.btn_three {
+    font-size: 6px;
+     position: relative;
+   bottom: 40px;
+}
  }
